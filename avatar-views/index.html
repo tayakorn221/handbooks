@@ -53,8 +53,12 @@ h1 .core{color:var(--red)}
   padding:.9rem 1.05rem .9rem 1rem;border:1px solid var(--rule);border-left:4px solid var(--red);
   background:var(--paper-d);color:var(--ink-2);font-size:clamp(.98rem,1.1vw,1.08rem)}
 
+.sheet h2{font-family:var(--disp);font-weight:700;letter-spacing:-.015em;line-height:1.15;
+  font-size:clamp(1.45rem,3vw,2.1rem);padding-top:clamp(22px,3.5vw,36px);
+  padding-bottom:.45rem;border-bottom:7px solid var(--ink)}
 .views{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16.5rem),1fr));
   gap:clamp(16px,2.4vw,28px);padding:clamp(28px,4vw,48px) 0 clamp(12px,2vw,20px)}
+.sheet .views{padding-top:clamp(18px,2.4vw,28px)}
 .card{display:block;text-decoration:none;background:var(--paper-d);border:1px solid var(--rule);
   min-width:0;transition:border-color .25s var(--e)}
 .card:hover,.card:focus-visible{border-color:var(--red)}
@@ -94,10 +98,27 @@ h1 .core{color:var(--red)}
   <header class="hero">
     <p class="eyebrow">ภาพอ้างอิง · 5 มุม · 3D</p>
     <h1>มุมมองตัวละครชุดสูทเขียว สำหรับทำโมเดล <span class="core">3D</span></h1>
-    <p class="note">ภาพสร้างด้วย AI ตรวจด้วยตาว่าตรงกับดีไซน์ต้นฉบับ ภาพมุมบนเป็นการคาดเดาของ AI ใช้เป็นไกด์คร่าวๆ</p>
+    <p class="note">ภาพสร้างและแก้ด้วย AI เอาแว่นกันแดดออกโดยแก้เฉพาะบริเวณตา ตรวจด้วยตาและเทียบพิกเซลว่าส่วนอื่นไม่เปลี่ยน ภาพมุมบนเป็นการคาดเดาของ AI ใช้เป็นไกด์คร่าวๆ</p>
   </header>
 
   <main>
+    <section class="sheet" aria-labelledby="originals">
+      <h2 id="originals">ภาพต้นฉบับ (เอาแว่นออกแล้ว)</h2>
+      <div class="views">
+        <a class="card" href="poster.png">
+          <figure>
+            <img src="poster.png" width="1211" height="1299" alt="ภาพต้นฉบับโปสเตอร์ ตัวละครชุดสูทเขียว ไม่ใส่แว่น">
+            <figcaption>โปสเตอร์</figcaption>
+          </figure>
+        </a>
+        <a class="card" href="turnaround.png">
+          <figure>
+            <img src="turnaround.png" width="1312" height="1199" alt="ภาพต้นฉบับเทิร์นอะราวด์ ตัวละครชุดสูทเขียว ไม่ใส่แว่น">
+            <figcaption>เทิร์นอะราวด์</figcaption>
+          </figure>
+        </a>
+      </div>
+    </section>
     <div class="views">
       <a class="card" href="front.jpg">
         <figure>
